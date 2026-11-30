@@ -1,6 +1,6 @@
 {
  "nota": "Il sigillo delle fotografie nella blockchain di Bitcoin, con OpenTimestamps (sigillo_bitcoin.py). Ogni prova collega l'impronta della fotografia, quella del registro delle firme, a un blocco di Bitcoin. Dal 15.11.2026 anche i file delle catene: le loro voci hanno «documento» al posto di «fotografia».",
- "aggiornato_il": "2026-11-24",
+ "aggiornato_il": "2026-11-30",
  "fotografie": [
   {
    "fotografia": "2026-09-21",
@@ -198,6 +198,13 @@
    "controllata_il": "2026-11-24"
   },
   {
+   "fotografia": "2026-11-30",
+   "impronta": "sha256:0ea2486df6e93f9ff2e546cd1baf55f0d972225ec4916ced0aae4ddeb80979ae",
+   "prova": "firme_bitcoin/2026-11-30.json.ots",
+   "inviata_il": "2026-11-30",
+   "stato": "in_attesa"
+  },
+  {
    "documento": "catene-2026-11-15",
    "impronta": "sha256:a65502129e0bc5dbe6b04309226ea2b26e57e303b7d853b4de3d6b5fcaa9911c",
    "prova": "firme_bitcoin/catene-2026-11-15.json.ots",
@@ -244,6 +251,14 @@
     "blockstream.info"
    ],
    "controllata_il": "2026-11-24"
+  },
+  {
+   "documento": "scenari-2026-11-24",
+   "impronta": "sha256:695606a120e64dc85737409042d6a726c38f9f50ef9d4c5dd205c93d476e6a60",
+   "prova": "firme_bitcoin/scenari-2026-11-24.json.ots",
+   "inviata_il": "2026-11-30",
+   "stato": "in_attesa",
+   "tipo": "catene"
   }
  ]
 }
