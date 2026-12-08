@@ -1,6 +1,6 @@
 {
  "nota": "Il sigillo delle fotografie nella blockchain di Bitcoin, con OpenTimestamps (sigillo_bitcoin.py). Ogni prova collega l'impronta della fotografia, quella del registro delle firme, a un blocco di Bitcoin. Dal 15.11.2026 anche i file delle catene: le loro voci hanno «documento» al posto di «fotografia».",
- "aggiornato_il": "2026-12-07",
+ "aggiornato_il": "2026-12-08",
  "fotografie": [
   {
    "fotografia": "2026-09-21",
@@ -217,7 +217,15 @@
    "impronta": "sha256:dfc2af39f558c37a8e3ea9f00c870955f32383ac3864965d137f101253f5b7c9",
    "prova": "firme_bitcoin/2026-12-07.json.ots",
    "inviata_il": "2026-12-07",
-   "stato": "in_attesa"
+   "stato": "sigillata",
+   "blocco": 979185,
+   "hash_blocco": "000000000000000000015d783547f6ffe93c1bca5bb7889a82f9c30602a79433",
+   "ora_blocco": "2026-12-07T19:06:29Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-08"
   },
   {
    "documento": "catene-2026-11-15",
@@ -288,16 +296,32 @@
    "impronta": "sha256:1cb08b482fe981d6ccc96d9b79af398f2a4f9a595f10395d82b6cfc8ac563752",
    "prova": "firme_bitcoin/scenari-2026-12-02.json.ots",
    "inviata_il": "2026-12-07",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 979185,
+   "hash_blocco": "000000000000000000015d783547f6ffe93c1bca5bb7889a82f9c30602a79433",
+   "ora_blocco": "2026-12-07T19:06:29Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-08"
   },
   {
    "documento": "scenari-2026-12-04",
    "impronta": "sha256:c279f0f6568707814921de426164a8338b8f40f46476926ffea345d550a976d2",
    "prova": "firme_bitcoin/scenari-2026-12-04.json.ots",
    "inviata_il": "2026-12-07",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 979185,
+   "hash_blocco": "000000000000000000015d783547f6ffe93c1bca5bb7889a82f9c30602a79433",
+   "ora_blocco": "2026-12-07T19:06:29Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-08"
   }
  ]
 }
