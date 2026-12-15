@@ -232,7 +232,15 @@
    "impronta": "sha256:49c69b2a8f615f088d924a26b597f8c410d75c62d72ae32e1e00cb47dea61623",
    "prova": "firme_bitcoin/2026-12-15.json.ots",
    "inviata_il": "2026-12-15",
-   "stato": "in_attesa"
+   "stato": "sigillata",
+   "blocco": 980211,
+   "hash_blocco": "00000000000000000001ec80e5f3b3037b1c9aab2d277236578a3e773aa6d235",
+   "ora_blocco": "2026-12-15T01:57:19Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-15"
   },
   {
    "documento": "catene-2026-11-15",
@@ -271,16 +279,32 @@
    "impronta": "sha256:0f0d6106589566f89e790717dac3c613b1492214a6ea01e947ffc9f089454714",
    "prova": "firme_bitcoin/fucina-2026-12-13.json.ots",
    "inviata_il": "2026-12-15",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 980211,
+   "hash_blocco": "00000000000000000001ec80e5f3b3037b1c9aab2d277236578a3e773aa6d235",
+   "ora_blocco": "2026-12-15T01:57:19Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-15"
   },
   {
    "documento": "prova-2026-12-13_seconda",
    "impronta": "sha256:eebad11bdf124b824b67d6f19d5775ddee0e249cd7153d4e19536e414b58489a",
    "prova": "firme_bitcoin/prova-2026-12-13_seconda.json.ots",
    "inviata_il": "2026-12-15",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 980211,
+   "hash_blocco": "00000000000000000001ec80e5f3b3037b1c9aab2d277236578a3e773aa6d235",
+   "ora_blocco": "2026-12-15T01:57:19Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-15"
   },
   {
    "documento": "scenari-2026-11-22",
@@ -351,16 +375,32 @@
    "impronta": "sha256:351738993b7baaa5d8392e8244e5ebf95911ddf1b5b1dfbc0fb4694d04fc7938",
    "prova": "firme_bitcoin/scenari-2026-12-08.json.ots",
    "inviata_il": "2026-12-15",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 980211,
+   "hash_blocco": "00000000000000000001ec80e5f3b3037b1c9aab2d277236578a3e773aa6d235",
+   "ora_blocco": "2026-12-15T01:57:19Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-15"
   },
   {
    "documento": "scenari-2026-12-12",
    "impronta": "sha256:8871e50b4e5b1b6b5accd120a471e8c3615a7b25ea0c5809374c2cd5c903f56b",
    "prova": "firme_bitcoin/scenari-2026-12-12.json.ots",
    "inviata_il": "2026-12-15",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 980211,
+   "hash_blocco": "00000000000000000001ec80e5f3b3037b1c9aab2d277236578a3e773aa6d235",
+   "ora_blocco": "2026-12-15T01:57:19Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-15"
   }
  ]
 }
