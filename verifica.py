@@ -58,6 +58,12 @@ def descrivi(voce):
         return f"la fotografia del {voce['fotografia']}"
     if str(voce.get("documento") or "").startswith("scenari-"):
         return f"il file di scenari {voce.get('documento')}"
+    if str(voce.get("documento") or "").startswith("fucina-"):
+        return f"il file di idee della Fucina {voce.get('documento')}"
+    if str(voce.get("documento") or "").startswith("scatti-"):
+        return f"il file di previsioni della Fucina {voce.get('documento')}"
+    if str(voce.get("documento") or "").startswith("prova-"):
+        return f"la prova della Fucina {voce.get('documento')}"
     return f"il file di catene {voce.get('documento')}"
 
 
@@ -106,7 +112,8 @@ def main(argv):
     if not problemi:
         ultima = voci[-1]
         foto = sum(1 for v in voci if v.get("fotografia"))
-        print(f"catena intatta: {len(voci)} documenti firmati ({foto} fotografie, {len(voci) - foto} file di catene); "
+        print(f"catena intatta: {len(voci)} documenti firmati ({foto} fotografie, {len(voci) - foto} file di catene, "
+              f"scenari e idee); "
               f"l'ultimo: {descrivi(ultima)}, firma del {ultima.get('firmata_il')}")
     per_impronta = {v.get("impronta"): v for v in voci}
     esito = 1 if problemi else 0
