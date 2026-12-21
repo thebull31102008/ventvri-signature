@@ -8,6 +8,8 @@ Dal 15 novembre 2026 nello stesso registro entrano anche le **catene**. Una cate
 
 Dal 22 novembre 2026 entrano anche gli **scenari**: per un filone, le incertezze che decidono i mesi successivi, ognuna con i suoi rami e le loro probabilità, e le domande datate su eventi vicini. Il programma ne sigilla lo stato una volta alla settimana, e alla chiusura ogni probabilità si vota con il punteggio di Brier.
 
+Da dicembre 2026 entrano anche le **previsioni per società**: ogni sabato, per ogni società quotata seguita, dove può andare il titolo a sette giorni, un mese, tre e sei mesi, uno e due anni, e la probabilità di battere il suo indice o di crollare rispetto a lui. Alla scadenza ogni previsione si vota con i prezzi veri.
+
 Un giudizio così vale solo se le previsioni non sono state ritoccate dopo. Questo repository serve a provarlo.
 
 ## Cosa c'è qui
@@ -66,6 +68,7 @@ Senza programmi: l'impronta è lo SHA-256 dei byte del file, con gli a capo nell
 | `documento`, `tipo` | per i file di catene, al posto di `fotografia`: il nome (`catene-AAAA-MM-GG`) e il tipo (`catene`) |
 | `sigillate_il`, `catene` | per i file di catene: il giorno del sigillo e quante catene contiene |
 | `sigillati_il`, `incertezze`, `domande` | per i file di scenari (`scenari-AAAA-MM-GG`, tipo `scenari`): il giorno del sigillo, quante incertezze e quante domande datate contiene |
+| `sigillata_il`, `societa` | per le previsioni per società (`societa-AAAA-MM-GG`, tipo `societa`): il sabato del sigillo e quante società contiene |
 
 L'impronta di una riga è lo SHA-256 del suo testo esatto (UTF-8, chiavi in ordine alfabetico, nessuno spazio).
 

@@ -62,6 +62,8 @@ def descrivi(voce):
         return f"il file di idee della Fucina {voce.get('documento')}"
     if str(voce.get("documento") or "").startswith("scatti-"):
         return f"il file di previsioni della Fucina {voce.get('documento')}"
+    if str(voce.get("documento") or "").startswith("societa-"):
+        return f"le previsioni per societa' {voce.get('documento')}"
     if str(voce.get("documento") or "").startswith("prova-"):
         return f"la prova della Fucina {voce.get('documento')}"
     return f"il file di catene {voce.get('documento')}"
