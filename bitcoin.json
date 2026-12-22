@@ -1,6 +1,6 @@
 {
  "nota": "Il sigillo delle fotografie nella blockchain di Bitcoin, con OpenTimestamps (sigillo_bitcoin.py). Ogni prova collega l'impronta della fotografia, quella del registro delle firme, a un blocco di Bitcoin. Dal 15.11.2026 anche i file delle catene: le loro voci hanno «documento» al posto di «fotografia».",
- "aggiornato_il": "2026-12-21",
+ "aggiornato_il": "2026-12-22",
  "fotografie": [
   {
    "fotografia": "2026-09-21",
@@ -247,7 +247,15 @@
    "impronta": "sha256:3f8c18e0369592023dcba5222d2ff1e56a55a8d5c1b9e96f9d91e5d7a74d6a27",
    "prova": "firme_bitcoin/2026-12-21.json.ots",
    "inviata_il": "2026-12-21",
-   "stato": "in_attesa"
+   "stato": "sigillata",
+   "blocco": 981080,
+   "hash_blocco": "00000000000000000001f5caf36f0b4591b6608187f4bfac4c4462591ad030ba",
+   "ora_blocco": "2026-12-21T15:38:23Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-22"
   },
   {
    "documento": "catene-2026-11-15",
@@ -302,8 +310,16 @@
    "impronta": "sha256:afcfba7b5c2f46ff33984970123a0e561dbf9a60846c8ba3c1b529f5217823a5",
    "prova": "firme_bitcoin/fucina-2026-12-20.json.ots",
    "inviata_il": "2026-12-21",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 981080,
+   "hash_blocco": "00000000000000000001f5caf36f0b4591b6608187f4bfac4c4462591ad030ba",
+   "ora_blocco": "2026-12-21T15:38:23Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-22"
   },
   {
    "documento": "prova-2026-12-13_seconda",
@@ -422,8 +438,16 @@
    "impronta": "sha256:ddc6ca1303d189d615988507ab827288bb7ff31d58b35499ffd13470074aff62",
    "prova": "firme_bitcoin/scenari-2026-12-16.json.ots",
    "inviata_il": "2026-12-21",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 981080,
+   "hash_blocco": "00000000000000000001f5caf36f0b4591b6608187f4bfac4c4462591ad030ba",
+   "ora_blocco": "2026-12-21T15:38:23Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-22"
   }
  ]
 }
