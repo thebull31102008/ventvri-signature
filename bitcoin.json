@@ -1,6 +1,6 @@
 {
  "nota": "Il sigillo delle fotografie nella blockchain di Bitcoin, con OpenTimestamps (sigillo_bitcoin.py). Ogni prova collega l'impronta della fotografia, quella del registro delle firme, a un blocco di Bitcoin. Dal 15.11.2026 anche i file delle catene: le loro voci hanno «documento» al posto di «fotografia».",
- "aggiornato_il": "2026-12-28",
+ "aggiornato_il": "2026-12-29",
  "fotografie": [
   {
    "fotografia": "2026-09-21",
@@ -262,7 +262,15 @@
    "impronta": "sha256:0a70c4de53aeb4f982f460e511cad9cf3016a50a712692439196cf9feb32dcc2",
    "prova": "firme_bitcoin/2026-12-28.json.ots",
    "inviata_il": "2026-12-28",
-   "stato": "in_attesa"
+   "stato": "sigillata",
+   "blocco": 982033,
+   "hash_blocco": "000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e",
+   "ora_blocco": "2026-12-28T17:07:06Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-29"
   },
   {
    "documento": "catene-2026-11-15",
@@ -333,8 +341,16 @@
    "impronta": "sha256:49b8539e94677bce5ab47a57f2539c791a522360d8d7ae79bd1a7bd51e143c8f",
    "prova": "firme_bitcoin/fucina-2026-12-27.json.ots",
    "inviata_il": "2026-12-28",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 982033,
+   "hash_blocco": "000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e",
+   "ora_blocco": "2026-12-28T17:07:06Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-29"
   },
   {
    "documento": "prova-2026-12-13_seconda",
@@ -469,16 +485,32 @@
    "impronta": "sha256:fa7c89c12c68799261165a3a67db19c09585fc484f1463012c8f21817018eae0",
    "prova": "firme_bitcoin/scenari-2026-12-22.json.ots",
    "inviata_il": "2026-12-28",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 982033,
+   "hash_blocco": "000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e",
+   "ora_blocco": "2026-12-28T17:07:06Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-29"
   },
   {
    "documento": "societa-2026-12-26",
    "impronta": "sha256:91fcf908672ae194cd1a2dd5a64f3db93ce1f56f2694b7a260f60c96fe4fa336",
    "prova": "firme_bitcoin/societa-2026-12-26.json.ots",
    "inviata_il": "2026-12-28",
-   "stato": "in_attesa",
-   "tipo": "catene"
+   "stato": "sigillata",
+   "tipo": "catene",
+   "blocco": 982033,
+   "hash_blocco": "000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e",
+   "ora_blocco": "2026-12-28T17:07:06Z",
+   "controllata_con": [
+    "mempool.space",
+    "blockstream.info"
+   ],
+   "controllata_il": "2026-12-29"
   }
  ]
 }
